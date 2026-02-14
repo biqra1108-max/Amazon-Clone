@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Best Sellers Clone</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f3f3f3;
+        }
+
+        header {
+            background-color: #232f3e;
+            color: white;
+            padding: 15px 20px;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        /* Sidebar Styling */
+        .sidebar {
+            width: 200px;
+            font-size: 13px;
+            color: #333;
+        }
+
+        .sidebar h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+
+        .sidebar li:hover {
+            color: #e47911;
+            text-decoration: underline;
+        }
+
+        /* Main Content Area */
+        .main-content {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-left: 1px solid #ddd;
+        }
+
+        .main-content h2 {
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            border: 1px solid #eee;
+            padding: 10px;
+            position: relative;
+            text-align: center;
+        }
+
+        .rank {
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: #e47911;
+            color: white;
+            padding: 2px 8px;
+            font-weight: bold;
+        }
+
+        .product-card img {
+            max-width: 100%;
+            height: 150px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .product-title {
+            font-size: 13px;
+            color: #007185;
+            height: 40px;
+            overflow: hidden;
+            margin-bottom: 5px;
+        }
+
+        .rating {
+            color: #ffa41c;
+            font-size: 12px;
+        }
+
+        .price {
+            font-size: 16px;
+            font-weight: bold;
+            color: #B12704;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <strong>Amazon Best Sellers</strong>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h3>Any Department</h3>
+            <ul>
+                <li>Collectible Coins</li>
+                <li>Books</li>
+                <li>Electronics</li>
+                <li>Home & Kitchen</li>
+                <li>Video Games</li>
+                <li>Toys & Games</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h2>Best Sellers in Collectible Coins</h2>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="rank">#1</div>
+                    <img src="https://images-na.ssl-images-amazon.com/images/I/81P9zCALo4L._AC_UL450_SR450,320_.jpg" alt="Coin">
+                    <div class="product-title">Heads I Get Tail/Tails I Get Head Commemorative Coin</div>
+                    <div class="rating">★★★★☆ (4,500)</div>
+                    <div class="price">$8.99</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="rank">#2</div>
+                    <img src="https://images-na.ssl-images-amazon.com/images/I/81bMZCPxkrL._AC_UL450_SR450,320_.jpg" alt="Coin">
+                    <div class="product-title">Lincoln Wheat Cent 1909-S VDB Design Pure Copper</div>
+                    <div class="rating">★★★★★ (1,200)</div>
+                    <div class="price">$12.95</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="rank">#3</div>
+                    <img src="https://images-na.ssl-images-amazon.com/images/I/81lFL2LQBJL._AC_UL450_SR450,320_.jpg" alt="Coin">
+                    <div class="product-title">50 Wheat Pennies (Unsearched Shotgun Roll)</div>
+                    <div class="rating">★★★☆☆ (850)</div>
+                    <div class="price">$15.00</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="rank">#4</div>
+                    <img src="https://images-na.ssl-images-amazon.com/images/I/61KPvGaVITL._AC_UL450_SR450,320_.jpg" alt="Coin">
+                    <div class="product-title">2026 Guide Book of United States Coins</div>
+                    <div class="rating">★★★★★ (3,100)</div>
+                    <div class="price">$29.95</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
